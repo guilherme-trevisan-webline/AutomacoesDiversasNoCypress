@@ -1,0 +1,22 @@
+[
+    {
+        "ementa": "cy.Requer informações ao Poder Executivo sobre as obras de pavimentação do bairro Central.",
+        "observacao": "cy.Prazo de resposta de 15 dias úteis a contar do recebimento."
+    },
+    {
+        "ementa": "cy.Solicita cópia do contrato de prestação de serviços de limpeza pública e resíduos.",
+        "observacao": "cy.Anexar todos os aditivos contratuais vigentes."
+    },
+    {
+        "ementa": "cy.Requer a realização de audiência pública para discutir a segurança no trânsito.",
+        "observacao": "cy.Sugerida a presença de representantes das associações de bairro."
+    },
+    {
+        "ementa": "cy.Solicita reparos na iluminação pública e troca de lâmpadas na Avenida Principal.",
+        "observacao": "cy.Pedido encaminhado com urgência devido a relatos dos moradores."
+    },
+    {
+        "ementa": "cy.Requer a prestação de contas dos recursos destinados ao combate da dengue.",
+        "observacao": "cy.Aguardando envio dos relatórios financeiros pela Secretaria de Saúde."
+    }
+]

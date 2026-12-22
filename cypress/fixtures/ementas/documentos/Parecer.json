@@ -1,0 +1,22 @@
+[
+    {
+        "ementa": "cy.Parecer favorável da Comissão de Constituição e Justiça ao Projeto de Lei nº 12/2026.",
+        "justificativa": "cy.Aprovado por unanimidade pelos membros presentes."
+    },
+    {
+        "ementa": "cy.Parecer contrário da Comissão de Finanças e Orçamento ao Projeto de Resolução.",
+        "justificativa": "cy.Identificada ausência de impacto orçamentário e estimativa de receita."
+    },
+    {
+        "ementa": "cy.Parecer com emenda modificativa ao Projeto de Lei sobre o uso de espaços públicos.",
+        "justificativa": "cy.Aguardando inclusão da emenda na ordem do dia para votação."
+    },
+    {
+        "ementa": "cy.Parecer do Relator referente à análise de admissibilidade da Proposta de Emenda.",
+        "justificativa": "cy.Conclui pela legalidade e constitucionalidade da matéria."
+    },
+    {
+        "ementa": "cy.Parecer da Comissão de Meio Ambiente sobre a criação de área de preservação.",
+        "justificativa": "cy.Recomendada a realização de vistoria técnica no local."
+    }
+]

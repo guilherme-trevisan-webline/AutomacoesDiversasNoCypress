@@ -1,0 +1,27 @@
+{
+  "name": "automacoesdiversasnocypress",
+  "version": "1.0.0",
+  "description": "Repo pra upar algumas automações que podem ser úteis no dia a dia",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guilherme-trevisan-webline/AutomacoesDiversasNoCypress.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/guilherme-trevisan-webline/AutomacoesDiversasNoCypress/issues"
+  },
+  "homepage": "https://github.com/guilherme-trevisan-webline/AutomacoesDiversasNoCypress#readme",
+  "devDependencies": {
+    "cypress": "^16.6.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.27.0"
+  }
+}
